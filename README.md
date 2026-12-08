@@ -96,7 +96,3 @@ Busco constantemente aprimorar minhas habilidades, desenvolver projetos e amplia
 
 ---
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=mateus-guerino&color=555555&style=flat-square&label=PROFILE+VIEWS" />
-</p>
-
